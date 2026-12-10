@@ -1,0 +1,1239 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.codahaleIncNoLabels",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 25923.374726050923,
+            "scoreError" : 440.6704726792049,
+            "scoreConfidence" : [
+                25482.704253371718,
+                26364.045198730128
+            ],
+            "scorePercentiles" : {
+                "0.0" : 25407.689383348705,
+                "50.0" : 25865.447373318206,
+                "90.0" : 26448.47929601887,
+                "95.0" : 26451.604667483436,
+                "99.0" : 26451.604667483436,
+                "99.9" : 26451.604667483436,
+                "99.99" : 26451.604667483436,
+                "99.999" : 26451.604667483436,
+                "99.9999" : 26451.604667483436,
+                "100.0" : 26451.604667483436
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    25470.212287793518,
+                    25407.689383348705,
+                    25514.043761835503,
+                    25418.459581103427,
+                    25536.409271627752
+                ],
+                [
+                    26436.29010503421,
+                    26451.604667483436,
+                    26425.93593329622,
+                    26422.461509462573,
+                    26446.395715042498
+                ],
+                [
+                    25847.88533724829,
+                    25862.12243942764,
+                    25870.40595968365,
+                    25865.447373318206,
+                    25875.25756505824
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.openTelemetryAdd",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 1149.7555232141167,
+            "scoreError" : 79.93044335253201,
+            "scoreConfidence" : [
+                1069.8250798615848,
+                1229.6859665666486
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1047.098906645063,
+                "50.0" : 1197.0009899016388,
+                "90.0" : 1207.427476193213,
+                "95.0" : 1208.210223909692,
+                "99.0" : 1208.210223909692,
+                "99.9" : 1208.210223909692,
+                "99.99" : 1208.210223909692,
+                "99.999" : 1208.210223909692,
+                "99.9999" : 1208.210223909692,
+                "100.0" : 1208.210223909692
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1047.098906645063,
+                    1047.4302171822048,
+                    1048.7390313771205,
+                    1047.1334614780155,
+                    1048.3081481549975
+                ],
+                [
+                    1208.210223909692,
+                    1206.905644382227,
+                    1197.0009899016388,
+                    1203.0859394903873,
+                    1201.2791523502738
+                ],
+                [
+                    1194.426922146499,
+                    1203.96820159717,
+                    1200.5134443623538,
+                    1197.0644371120538,
+                    1195.168128122055
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.openTelemetryInc",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 1075.5179773539116,
+            "scoreError" : 85.7853823692178,
+            "scoreConfidence" : [
+                989.7325949846938,
+                1161.3033597231295
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1008.4728798060496,
+                "50.0" : 1031.4324080042386,
+                "90.0" : 1185.2534947866884,
+                "95.0" : 1185.3564852169343,
+                "99.0" : 1185.3564852169343,
+                "99.9" : 1185.3564852169343,
+                "99.99" : 1185.3564852169343,
+                "99.999" : 1185.3564852169343,
+                "99.9999" : 1185.3564852169343,
+                "100.0" : 1185.3564852169343
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1185.3564852169343,
+                    1184.877067140299,
+                    1185.1848344998577,
+                    1181.8728833130604,
+                    1184.597035059959
+                ],
+                [
+                    1031.4324080042386,
+                    1034.0051617701697,
+                    1030.4646261333023,
+                    1029.146344500464,
+                    1035.5365612597889
+                ],
+                [
+                    1010.2896794340891,
+                    1013.5009964284753,
+                    1008.4728798060496,
+                    1008.8269689404269,
+                    1009.2057288015602
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.openTelemetryIncNoLabels",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 1037.125885074921,
+            "scoreError" : 89.44016160493375,
+            "scoreConfidence" : [
+                947.6857234699871,
+                1126.5660466798547
+            ],
+            "scorePercentiles" : {
+                "0.0" : 914.1043248629018,
+                "50.0" : 1035.560748172813,
+                "90.0" : 1140.2007032348888,
+                "95.0" : 1144.0808770623576,
+                "99.0" : 1144.0808770623576,
+                "99.9" : 1144.0808770623576,
+                "99.99" : 1144.0808770623576,
+                "99.999" : 1144.0808770623576,
+                "99.9999" : 1144.0808770623576,
+                "100.0" : 1144.0808770623576
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1033.6621595821475,
+                    1036.177587899089,
+                    1037.140836644307,
+                    1032.626973645957,
+                    1035.560748172813
+                ],
+                [
+                    947.1822944110318,
+                    954.7686005646742,
+                    950.3171305054368,
+                    932.6572152088736,
+                    914.1043248629018
+                ],
+                [
+                    1137.613920683243,
+                    1133.093096459847,
+                    1135.0394328239704,
+                    1132.8630775971674,
+                    1144.0808770623576
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.prometheusAdd",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 25008.069679768254,
+            "scoreError" : 87.02697610701455,
+            "scoreConfidence" : [
+                24921.04270366124,
+                25095.09665587527
+            ],
+            "scorePercentiles" : {
+                "0.0" : 24872.73578346329,
+                "50.0" : 25032.68201767623,
+                "90.0" : 25117.54105621669,
+                "95.0" : 25157.75394878772,
+                "99.0" : 25157.75394878772,
+                "99.9" : 25157.75394878772,
+                "99.99" : 25157.75394878772,
+                "99.999" : 25157.75394878772,
+                "99.9999" : 25157.75394878772,
+                "100.0" : 25157.75394878772
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    24872.73578346329,
+                    24898.37489247093,
+                    24902.597182635127,
+                    24967.77525422754,
+                    24946.538969899288
+                ],
+                [
+                    25079.890422812437,
+                    25036.960984960733,
+                    25032.68201767623,
+                    25064.606679070428,
+                    25069.37269629797
+                ],
+                [
+                    25042.540012848418,
+                    25090.73246116934,
+                    24990.438529208528,
+                    24968.045360995864,
+                    25157.75394878772
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.prometheusInc",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 25634.425181994182,
+            "scoreError" : 38.741217520652974,
+            "scoreConfidence" : [
+                25595.68396447353,
+                25673.166399514834
+            ],
+            "scorePercentiles" : {
+                "0.0" : 25575.084958536303,
+                "50.0" : 25643.706433314095,
+                "90.0" : 25674.405150867537,
+                "95.0" : 25675.693753993997,
+                "99.0" : 25675.693753993997,
+                "99.9" : 25675.693753993997,
+                "99.99" : 25675.693753993997,
+                "99.999" : 25675.693753993997,
+                "99.9999" : 25675.693753993997,
+                "100.0" : 25675.693753993997
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    25669.294167247146,
+                    25671.91068350064,
+                    25673.022302094185,
+                    25675.693753993997,
+                    25673.546082116565
+                ],
+                [
+                    25613.61034523975,
+                    25612.614778576462,
+                    25575.084958536303,
+                    25585.423759416637,
+                    25585.79601989553
+                ],
+                [
+                    25598.13896604662,
+                    25647.53834940134,
+                    25649.02018937994,
+                    25643.706433314095,
+                    25641.976941153567
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.prometheusNoLabelsInc",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 25828.957165058775,
+            "scoreError" : 43.87757481752114,
+            "scoreConfidence" : [
+                25785.079590241254,
+                25872.834739876296
+            ],
+            "scorePercentiles" : {
+                "0.0" : 25759.139124705394,
+                "50.0" : 25841.23585202792,
+                "90.0" : 25882.120904906988,
+                "95.0" : 25884.146987294742,
+                "99.0" : 25884.146987294742,
+                "99.9" : 25884.146987294742,
+                "99.99" : 25884.146987294742,
+                "99.999" : 25884.146987294742,
+                "99.9999" : 25884.146987294742,
+                "100.0" : 25884.146987294742
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    25862.592325468962,
+                    25841.23585202792,
+                    25815.987412316783,
+                    25861.132280084985,
+                    25789.421578006855
+                ],
+                [
+                    25782.103982773016,
+                    25799.296998305974,
+                    25759.139124705394,
+                    25800.505573342387,
+                    25783.42954212377
+                ],
+                [
+                    25853.097267802914,
+                    25874.321849172382,
+                    25884.146987294742,
+                    25847.176519140343,
+                    25880.77018331515
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.simpleclientAdd",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 6092.775105206502,
+            "scoreError" : 125.29444934685576,
+            "scoreConfidence" : [
+                5967.4806558596465,
+                6218.069554553358
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5995.786223807558,
+                "50.0" : 6020.881173221085,
+                "90.0" : 6263.020155210423,
+                "95.0" : 6272.000937559932,
+                "99.0" : 6272.000937559932,
+                "99.9" : 6272.000937559932,
+                "99.99" : 6272.000937559932,
+                "99.999" : 6272.000937559932,
+                "99.9999" : 6272.000937559932,
+                "100.0" : 6272.000937559932
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    6250.7608960439575,
+                    6250.706471281896,
+                    6272.000937559932,
+                    6257.032966977416,
+                    6229.1677336639605
+                ],
+                [
+                    6040.60354484695,
+                    6020.881173221085,
+                    5995.786223807558,
+                    6008.556834709864,
+                    6008.070627832294
+                ],
+                [
+                    6022.629820781373,
+                    6011.998388692412,
+                    6007.332917574176,
+                    6004.276972823594,
+                    6011.821068281064
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.simpleclientInc",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 6271.864325371024,
+            "scoreError" : 136.62960294208133,
+            "scoreConfidence" : [
+                6135.234722428943,
+                6408.493928313105
+            ],
+            "scorePercentiles" : {
+                "0.0" : 6131.298991785906,
+                "50.0" : 6232.975050063227,
+                "90.0" : 6446.245248893816,
+                "95.0" : 6446.785774991206,
+                "99.0" : 6446.785774991206,
+                "99.9" : 6446.785774991206,
+                "99.99" : 6446.785774991206,
+                "99.999" : 6446.785774991206,
+                "99.9999" : 6446.785774991206,
+                "100.0" : 6446.785774991206
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    6238.815730754127,
+                    6233.775420787263,
+                    6232.975050063227,
+                    6221.473850301861,
+                    6213.758088421072
+                ],
+                [
+                    6440.304896425885,
+                    6435.957858685652,
+                    6428.054786068286,
+                    6445.884898162223,
+                    6446.785774991206
+                ],
+                [
+                    6163.074477878935,
+                    6173.457843855733,
+                    6131.298991785906,
+                    6132.678755267974,
+                    6139.668457116014
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.CounterBenchmark.simpleclientNoLabelsInc",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 6155.673715122567,
+            "scoreError" : 35.74987514152903,
+            "scoreConfidence" : [
+                6119.923839981038,
+                6191.423590264096
+            ],
+            "scorePercentiles" : {
+                "0.0" : 6080.848399091676,
+                "50.0" : 6163.134735370172,
+                "90.0" : 6194.403581217041,
+                "95.0" : 6219.31402908182,
+                "99.0" : 6219.31402908182,
+                "99.9" : 6219.31402908182,
+                "99.99" : 6219.31402908182,
+                "99.999" : 6219.31402908182,
+                "99.9999" : 6219.31402908182,
+                "100.0" : 6219.31402908182
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    6219.31402908182,
+                    6177.796615973855,
+                    6160.714067816628,
+                    6149.03457776083,
+                    6163.134735370172
+                ],
+                [
+                    6080.848399091676,
+                    6130.385168581226,
+                    6142.311654415905,
+                    6152.063032383887,
+                    6099.502409466129
+                ],
+                [
+                    6167.778028441159,
+                    6172.141062659298,
+                    6167.627759116194,
+                    6176.690111601017,
+                    6175.764075078709
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.HistogramBenchmark.openTelemetryClassic",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 427.30394593104944,
+            "scoreError" : 27.7007927076885,
+            "scoreConfidence" : [
+                399.60315322336095,
+                455.00473863873793
+            ],
+            "scorePercentiles" : {
+                "0.0" : 374.4503186575951,
+                "50.0" : 427.4892621733851,
+                "90.0" : 464.48978719652854,
+                "95.0" : 465.0171223733149,
+                "99.0" : 465.0171223733149,
+                "99.9" : 465.0171223733149,
+                "99.99" : 465.0171223733149,
+                "99.999" : 465.0171223733149,
+                "99.9999" : 465.0171223733149,
+                "100.0" : 465.0171223733149
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    405.62027892678225,
+                    406.32746404533015,
+                    406.5106578745525,
+                    405.4127421003234,
+                    405.5085412499137
+                ],
+                [
+                    427.4892621733851,
+                    374.4503186575951,
+                    427.37219312796645,
+                    464.1382304120043,
+                    465.0171223733149
+                ],
+                [
+                    444.6915604387416,
+                    451.88162935330473,
+                    441.4216278310204,
+                    441.2403142983775,
+                    442.47724610312986
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.HistogramBenchmark.openTelemetryExponential",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 341.17786332779775,
+            "scoreError" : 13.19817020782064,
+            "scoreConfidence" : [
+                327.9796931199771,
+                354.3760335356184
+            ],
+            "scorePercentiles" : {
+                "0.0" : 328.8802409238883,
+                "50.0" : 336.12147274005383,
+                "90.0" : 357.93362433704414,
+                "95.0" : 358.13251757143576,
+                "99.0" : 358.13251757143576,
+                "99.9" : 358.13251757143576,
+                "99.99" : 358.13251757143576,
+                "99.999" : 358.13251757143576,
+                "99.9999" : 358.13251757143576,
+                "100.0" : 358.13251757143576
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    329.59469501040206,
+                    329.3881125559794,
+                    328.8802409238883,
+                    330.0885774246687,
+                    329.80210626075564
+                ],
+                [
+                    336.8686453148659,
+                    336.04317348884564,
+                    336.12147274005383,
+                    336.12053212564444,
+                    336.9491360206815
+                ],
+                [
+                    358.13251757143576,
+                    357.31178285958447,
+                    357.6023019267137,
+                    356.9636268459972,
+                    357.80102884744974
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.HistogramBenchmark.prometheusClassic",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2373.6422086551,
+            "scoreError" : 242.39820199887853,
+            "scoreConfidence" : [
+                2131.2440066562217,
+                2616.0404106539786
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2058.995589016895,
+                "50.0" : 2405.824227435155,
+                "90.0" : 2788.461128646637,
+                "95.0" : 2842.4257728963207,
+                "99.0" : 2842.4257728963207,
+                "99.9" : 2842.4257728963207,
+                "99.99" : 2842.4257728963207,
+                "99.999" : 2842.4257728963207,
+                "99.9999" : 2842.4257728963207,
+                "100.0" : 2842.4257728963207
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    2421.2793313221414,
+                    2414.525082267455,
+                    2406.672044705799,
+                    2233.7052174923865,
+                    2215.419867952639
+                ],
+                [
+                    2459.400867996523,
+                    2463.054320564128,
+                    2063.0725439155885,
+                    2067.719116418759,
+                    2058.995589016895
+                ],
+                [
+                    2752.4846991468476,
+                    2842.4257728963207,
+                    2399.432995097844,
+                    2400.621453598019,
+                    2405.824227435155
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.HistogramBenchmark.prometheusNative",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 1925.9731903636318,
+            "scoreError" : 61.76888691732329,
+            "scoreConfidence" : [
+                1864.2043034463086,
+                1987.742077280955
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1763.5304328678487,
+                "50.0" : 1950.4077401515624,
+                "90.0" : 1969.893656465665,
+                "95.0" : 1971.88669265221,
+                "99.0" : 1971.88669265221,
+                "99.9" : 1971.88669265221,
+                "99.99" : 1971.88669265221,
+                "99.999" : 1971.88669265221,
+                "99.9999" : 1971.88669265221,
+                "100.0" : 1971.88669265221
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1857.628386666842,
+                    1763.5304328678487,
+                    1857.0941009314436,
+                    1935.1802537523486,
+                    1957.4230202679787
+                ],
+                [
+                    1925.5833683847736,
+                    1967.9039246412308,
+                    1968.5649656746348,
+                    1971.88669265221,
+                    1958.5283363364938
+                ],
+                [
+                    1950.4077401515624,
+                    1952.6550441829693,
+                    1961.6205528026996,
+                    1946.509711868682,
+                    1915.0813242727615
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.HistogramBenchmark.simpleclient",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 4087.94002211831,
+            "scoreError" : 55.16206508738188,
+            "scoreConfidence" : [
+                4032.777957030928,
+                4143.1020872056915
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3995.0445205761903,
+                "50.0" : 4102.585008649363,
+                "90.0" : 4145.426269811692,
+                "95.0" : 4146.438513412676,
+                "99.0" : 4146.438513412676,
+                "99.9" : 4146.438513412676,
+                "99.99" : 4146.438513412676,
+                "99.999" : 4146.438513412676,
+                "99.9999" : 4146.438513412676,
+                "100.0" : 4146.438513412676
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    4044.7114526801865,
+                    4020.253981209424,
+                    4034.957660934638,
+                    4035.9275515498884,
+                    4061.9910921876317
+                ],
+                [
+                    3995.0445205761903,
+                    4106.2094132363445,
+                    4104.4333887395505,
+                    4102.585008649363,
+                    4099.224944013651
+                ],
+                [
+                    4139.084820713471,
+                    4140.041077555462,
+                    4143.445465571799,
+                    4144.751440744369,
+                    4146.438513412676
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.TextFormatUtilBenchmark.openMetricsWriteToByteArray",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 271506.40931863966,
+            "scoreError" : 709.3824423905486,
+            "scoreConfidence" : [
+                270797.0268762491,
+                272215.7917610302
+            ],
+            "scorePercentiles" : {
+                "0.0" : 270176.812797725,
+                "50.0" : 271437.1761652446,
+                "90.0" : 272319.82486519776,
+                "95.0" : 272481.58448522916,
+                "99.0" : 272481.58448522916,
+                "99.9" : 272481.58448522916,
+                "99.99" : 272481.58448522916,
+                "99.999" : 272481.58448522916,
+                "99.9999" : 272481.58448522916,
+                "100.0" : 272481.58448522916
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    270711.30456656456,
+                    272030.7609778238,
+                    271278.4916294956,
+                    271316.2792268095,
+                    272481.58448522916
+                ],
+                [
+                    270697.93087954895,
+                    271144.7115408063,
+                    272136.44082771766,
+                    272178.9968787138,
+                    271913.1887329976
+                ],
+                [
+                    272211.98511851014,
+                    271704.47939529066,
+                    271437.1761652446,
+                    270176.812797725,
+                    271175.99655711756
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.TextFormatUtilBenchmark.openMetricsWriteToNull",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 274283.941642177,
+            "scoreError" : 1533.7222049927568,
+            "scoreConfidence" : [
+                272750.2194371842,
+                275817.6638471698
+            ],
+            "scorePercentiles" : {
+                "0.0" : 272069.2736797068,
+                "50.0" : 274354.92084267567,
+                "90.0" : 276831.4994026267,
+                "95.0" : 277179.8572001851,
+                "99.0" : 277179.8572001851,
+                "99.9" : 277179.8572001851,
+                "99.99" : 277179.8572001851,
+                "99.999" : 277179.8572001851,
+                "99.9999" : 277179.8572001851,
+                "100.0" : 277179.8572001851
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    273255.89852405776,
+                    274537.1501920548,
+                    274448.26410105225,
+                    274354.92084267567,
+                    274282.1360477562
+                ],
+                [
+                    274787.0098679008,
+                    275782.2765652898,
+                    277179.8572001851,
+                    276599.2608709211,
+                    274380.65785171796
+                ],
+                [
+                    274134.0631128909,
+                    272069.2736797068,
+                    272877.1237960585,
+                    272711.24355339474,
+                    272859.98842699314
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.TextFormatUtilBenchmark.prometheusWriteToByteArray",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 289893.24038262106,
+            "scoreError" : 1144.0436974169302,
+            "scoreConfidence" : [
+                288749.1966852041,
+                291037.284080038
+            ],
+            "scorePercentiles" : {
+                "0.0" : 288228.80818657746,
+                "50.0" : 289833.33167453797,
+                "90.0" : 291592.0065518439,
+                "95.0" : 291625.68495899986,
+                "99.0" : 291625.68495899986,
+                "99.9" : 291625.68495899986,
+                "99.99" : 291625.68495899986,
+                "99.999" : 291625.68495899986,
+                "99.9999" : 291625.68495899986,
+                "100.0" : 291625.68495899986
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    289833.33167453797,
+                    291625.68495899986,
+                    288888.0331219724,
+                    288880.4153256799,
+                    288228.80818657746
+                ],
+                [
+                    290637.90244231344,
+                    289565.36582672835,
+                    289390.1780469559,
+                    290351.2136971323,
+                    290383.2079192041
+                ],
+                [
+                    290187.4702470022,
+                    289324.70225279155,
+                    288423.92789704655,
+                    291108.8098619679,
+                    291569.55428040656
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "io.prometheus.metrics.benchmarks.TextFormatUtilBenchmark.prometheusWriteToNull",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/home/runner/.local/share/mise/installs/java/temurin-25.0.2+10.0.LTS/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 3,
+        "warmupTime" : "10 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "10 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 290836.87248838803,
+            "scoreError" : 995.7552775732212,
+            "scoreConfidence" : [
+                289841.1172108148,
+                291832.6277659613
+            ],
+            "scorePercentiles" : {
+                "0.0" : 289726.7321934656,
+                "50.0" : 290628.6300204287,
+                "90.0" : 292661.8688829825,
+                "95.0" : 293114.8244482789,
+                "99.0" : 293114.8244482789,
+                "99.9" : 293114.8244482789,
+                "99.99" : 293114.8244482789,
+                "99.999" : 293114.8244482789,
+                "99.9999" : 293114.8244482789,
+                "100.0" : 293114.8244482789
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    290232.14540505386,
+                    291646.0897772149,
+                    292359.8985061183,
+                    290946.0694952847,
+                    293114.8244482789
+                ],
+                [
+                    290528.0711353088,
+                    289919.930843601,
+                    289925.1506490304,
+                    290631.97198612895,
+                    290628.6300204287
+                ],
+                [
+                    289726.7321934656,
+                    291068.0919186313,
+                    290616.38138244936,
+                    290997.9831976835,
+                    290211.1163671422
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
